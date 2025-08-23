@@ -3,8 +3,8 @@
     int main (){
         int var1=10;
 
-printf("%c", 'L'); → L
-printf("%d", 20); → 20
-printf("%f", 5.50f); → 5.500000
-printf("%d", true); → 1;;/;/.
+printf("%c", 'L'); 
+printf("%d", 20); 
+printf("%f", 5.50f); 
+printf("%d", true);
     }
